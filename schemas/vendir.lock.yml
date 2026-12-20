@@ -152,12 +152,12 @@ directories:
     path: .
   path: _sources/kgateway
 - contents:
-  - configDigest: 52bd70cd953cc0ee1fed823186e5060f123b1506241f184489334a4f0eb2aadc
+  - configDigest: fb969969acfd20bc1e0f5f50b749e50de61fa16affcb953de9fc8c824de8bcc3
     git:
-      commitTitle: 'chore(release): 0.10.17 (#603)...'
-      sha: b941735f91b0e9ddfe54e8953baa9f92c0d4e26c
+      commitTitle: 'chore(release): 0.11.2 (#762)...'
+      sha: ae98e833484190cacd068f01ac807e168a5915ca
       tags:
-      - 0.10.17
+      - 0.11.2
     path: .
   path: _sources/kopiur
 - contents:
